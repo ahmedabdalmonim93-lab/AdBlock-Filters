@@ -79071,12 +79071,6 @@
     "domains": [
       "*"
     ],
-    "selector": "div[id^=\"optidigital-adslot\"]"
-  },
-  {
-    "domains": [
-      "*"
-    ],
     "selector": "div[id^=\"rc-widget-\"]"
   },
   {
