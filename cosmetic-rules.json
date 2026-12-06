@@ -28149,12 +28149,6 @@
     "domains": [
       "*"
     ],
-    "selector": ".ad-banner-300x250"
-  },
-  {
-    "domains": [
-      "*"
-    ],
     "selector": ".ad-banner-5"
   },
   {
@@ -49426,12 +49420,6 @@
       "*"
     ],
     "selector": ".advertisement-background"
-  },
-  {
-    "domains": [
-      "*"
-    ],
-    "selector": ".advertisement-banner"
   },
   {
     "domains": [
