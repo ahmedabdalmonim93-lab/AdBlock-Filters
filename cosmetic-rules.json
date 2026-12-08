@@ -76911,12 +76911,6 @@
     "domains": [
       "*"
     ],
-    "selector": "[data-ez-name]"
-  },
-  {
-    "domains": [
-      "*"
-    ],
     "selector": "[data-freestar-ad][id]"
   },
   {
