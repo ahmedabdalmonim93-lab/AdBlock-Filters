@@ -28671,12 +28671,6 @@
     "domains": [
       "*"
     ],
-    "selector": ".ad-box:not(#ad-banner):not(:empty)"
-  },
-  {
-    "domains": [
-      "*"
-    ],
     "selector": ".ad-box_h"
   },
   {
@@ -79348,12 +79342,6 @@
       "*"
     ],
     "selector": ".Ad-Container:not(.adsbygoogle)"
-  },
-  {
-    "domains": [
-      "*"
-    ],
-    "selector": ".ad-area:not(.text-ad)"
   },
   {
     "domains": [
