@@ -79347,7 +79347,13 @@
     "domains": [
       "*"
     ],
-    "selector": ".ad-placeholder:not(#filter_ads_by_classname):not(#detect_ad_empire):not(#detect):not(.adsbox)"
+    "selector": ".ad-area:not(.ad-box, .text-ad)"
+  },
+  {
+    "domains": [
+      "*"
+    ],
+    "selector": ".ad-placeholder:not(#detect, #detect_ad_empire, #filter_ads_by_classname, .adsbox)"
   },
   {
     "domains": [
