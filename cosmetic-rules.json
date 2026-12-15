@@ -56625,6 +56625,12 @@
     "domains": [
       "*"
     ],
+    "selector": ".dd-dialog-wrapper .response__promoted"
+  },
+  {
+    "domains": [
+      "*"
+    ],
     "selector": ".deckAd"
   },
   {
