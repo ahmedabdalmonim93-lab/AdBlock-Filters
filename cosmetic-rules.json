@@ -76869,12 +76869,6 @@
     "domains": [
       "*"
     ],
-    "selector": "[data-asg-ins]"
-  },
-  {
-    "domains": [
-      "*"
-    ],
     "selector": "[data-block-type=\"ad\"]"
   },
   {
