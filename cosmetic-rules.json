@@ -81918,6 +81918,12 @@
   },
   {
     "domains": [
+      "focus-news.net#@"
+    ],
+    "selector": "ads-container"
+  },
+  {
+    "domains": [
       "ads.nipr.ac.jp#@"
     ],
     "selector": "ads-header"
