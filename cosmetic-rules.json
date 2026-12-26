@@ -31149,12 +31149,6 @@
     "domains": [
       "*"
     ],
-    "selector": ".ad-on"
-  },
-  {
-    "domains": [
-      "*"
-    ],
     "selector": ".ad-on-top"
   },
   {
