@@ -24177,6 +24177,12 @@
     "domains": [
       "*"
     ],
+    "selector": "#vastnode"
+  },
+  {
+    "domains": [
+      "*"
+    ],
     "selector": "#velsof_wheel_container"
   },
   {
